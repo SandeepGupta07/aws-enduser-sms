@@ -1,7 +1,7 @@
 # aws-enduser-sms
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/SandeepGupta07/aws-enduser-sms.svg)](https://pkg.go.dev/github.com/SandeepGupta07/aws-enduser-sms)
-[![Go Report Card](https://goreportcard.com/badge/github.com/SandeepGupta07/aws-enduser-sms)](https://goreportcard.com/report/github.com/SandeepGupta07/aws-enduser-sms)
+[![Go Reference](https://pkg.go.dev/badge/github.com/sundeep-build/aws-enduser-sms.svg)](https://pkg.go.dev/github.com/sundeep-build/aws-enduser-sms)
+[![Go Report Card](https://goreportcard.com/badge/github.com/sundeep-build/aws-enduser-sms)](https://goreportcard.com/report/github.com/sundeep-build/aws-enduser-sms)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 Minimal Go client for sending SMS via **AWS End User Messaging** (Pinpoint SMS Voice V2).
@@ -17,7 +17,7 @@ Supports:
 ## Installation
 
 ```bash
-go get github.com/SandeepGupta07/aws-enduser-sms
+go get github.com/sundeep-build/aws-enduser-sms
 ```
 
 Requires Go 1.23+.
@@ -25,7 +25,7 @@ Requires Go 1.23+.
 ## Quick start
 
 ```go
-import awssms "github.com/SandeepGupta07/aws-enduser-sms"
+import awssms "github.com/sundeep-build/aws-enduser-sms"
 
 client, err := awssms.New(awssms.Config{
     AccessKey: os.Getenv("AWS_SMS_ACCESS_KEY"),

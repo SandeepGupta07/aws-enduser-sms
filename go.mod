@@ -1,4 +1,4 @@
-module github.com/SandeepGupta07/aws-enduser-sms
+module github.com/sundeep-build/aws-enduser-sms
 
 go 1.23
 

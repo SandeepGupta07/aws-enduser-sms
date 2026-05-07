@@ -18,7 +18,7 @@ import (
 	"os"
 	"time"
 
-	awssms "github.com/SandeepGupta07/aws-enduser-sms"
+	awssms "github.com/sundeep-build/aws-enduser-sms"
 )
 
 func main() {
