@@ -1,0 +1,15 @@
+# Environment / secrets
+.env
+.env.*
+*.env
+
+# Build output
+*.exe
+*.out
+/bin/
+
+# macOS
+.DS_Store
+
+# Integration test binary (cmd/send is for manual testing only)
+/cmd/send/send
